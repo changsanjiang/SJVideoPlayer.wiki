@@ -1,6 +1,7 @@
 ## In this page
 - [Adapters](#Adapters)
 - [Button Item Control](#Button-Item-Control)
+- [Other Configuration](#Other-Configuration)
 
 ## Adapters
 The default edge control layer has `top, left, bottom, right, center` adapters, as follows: 
@@ -33,4 +34,18 @@ You can [`add, remove, update`](#Button-Item-Control) items of any adapter.
         item.image = ...;
         [_player.defaultEdgeControlLayer.topAdapter reload]; 
     }
+```
+
+## Other Configuration
+
+```Objective-C
+    SJEdgeControlLayer *controlLayer = self.player.defaultEdgeControlLayer;
+    controlLayer.hiddenBackButtonWhenOrientationIsPortrait = YES;
+    controlLayer.showResidentBackButton = YES;
+
+    controlLayer.disabledPromptWhenNetworkStatusChanges = YES;
+    controlLayer.showNetworkSpeedToLoadingView = YES; 
+
+    controlLayer.hiddenBottomProgressIndicator = NO;
+    controlLayer.bottomProgressIndicatorHeight = 3.0;
 ```
