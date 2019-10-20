@@ -13,11 +13,19 @@ pod 'SJVideoPlayer'
 
 v2.6.5 version and later need to configure rotation in your project. please follow the steps below to configure it.
 
+[Demo here](https://github.com/changsanjiang/SJVideoPlayer/files/3550253/swift-TestPlayer.zip)
+
 - step 1:
 ![](https://camo.githubusercontent.com/3d5d55dd5662ab15d3c9ff6ee3f344078d818430/68747470733a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f323331383639312d666239393864366561393862366632632e706e673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)
 
 - step 2:
-![](https://camo.githubusercontent.com/5ff134de2a472a6bec828b835b2db2fa72a711d2/68747470733a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f323331383639312d323935616436643065663563363361642e706e673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)
+```Objective-C
+@implementation AppDelegate
+- (UIInterfaceOrientationMask)application:(UIApplication *)application supportedInterfaceOrientationsForWindow:(UIWindow *)window {
+    return UIInterfaceOrientationMaskAll;
+}
+@end
+```
 
 - step 3:
 ```Objective-C
