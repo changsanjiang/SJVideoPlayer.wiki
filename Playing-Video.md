@@ -1,4 +1,4 @@
-## In this guide
+## In this page
 - [Create Player](#Create-Player)
 - [Create Asset](#Create-Asset)
 - [Playback Control](#Playback-Control)
