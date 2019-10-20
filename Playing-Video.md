@@ -1,6 +1,6 @@
 ## In this guide
-- [Create Instance](#Create-Instance)
-- [Play A Video](#Play-A-Video)
+- [Create Player](#Create-Player)
+- [Play Video](#Play-Video)
 - [Playback Control](#Playback-Control)
     - Play
     - Pause
@@ -10,7 +10,7 @@
     - SeekToTime
 
 
-## Create Instance
+## Create Player
 
 ```swift
 class ViewController: UIViewController {
@@ -28,7 +28,7 @@ class ViewController: UIViewController {
 }
 ```
 
-## Play A Video
+## Play Video
 ```swift
     if let url = URL.init(string: "http://.../demo.mp4") {
         self.player.urlAsset = SJVideoPlayerURLAsset.init(url: url)
