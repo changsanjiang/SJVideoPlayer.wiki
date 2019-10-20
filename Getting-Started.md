@@ -11,9 +11,6 @@ SJVideoPlayer is available through [CocoaPods](https://cocoapods.org/pods/SJVide
 pod 'SJVideoPlayer'
 ```
 
-- Save your Podfile
-- Run `$ pod install`
-
 ## Configure rotation
 
 v2.6.5 version and later need to configure rotation in your project. please follow the steps below to configure it.
