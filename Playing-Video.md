@@ -1,6 +1,6 @@
 ## In this guide
 - [Create Player](#Create-Player)
-- [Play Video](#Play-Video)
+- [Create Asset](#Create-Asset)
 - [Playback Control](#Playback-Control)
     - Play
     - Pause
@@ -28,7 +28,7 @@ class ViewController: UIViewController {
 }
 ```
 
-## Play Video
+## Create Asset
 ```swift
     if let url = URL.init(string: "http://.../demo.mp4") {
         self.player.urlAsset = SJVideoPlayerURLAsset.init(url: url)
