@@ -1,7 +1,7 @@
 ## In this page
 - [Installation](#Installation)
 - [Configure rotation](#Configure-rotation)
-- [Demo](#Demo)
+- [Demo](https://github.com/changsanjiang/SJVideoPlayer/files/3747457/SJVideoPlayerDemo.zip)
 
 ## Installation
  
@@ -82,8 +82,4 @@ v2.6.5 version and later need to configure rotation in your project. please foll
     return self.topViewController;
 }
 @end
-```
-
-## Demo
-
-[Here](https://github.com/changsanjiang/SJVideoPlayer/files/3747457/SJVideoPlayerDemo.zip)
+``` 
