@@ -1,3 +1,8 @@
+## In this guide
+- [Installation](#Installation)
+- [Configure rotation](#Configure rotation)
+
+
 ## Installation
  
 SJVideoPlayer is available through [CocoaPods](https://cocoapods.org/pods/SJVideoPlayer). To install it, simply add the following line to your Podfile:
