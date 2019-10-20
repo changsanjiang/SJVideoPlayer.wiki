@@ -1,25 +1,31 @@
 ## In this page
+- [Adapters](#Adapters)
 - [Button Item Control](#Button-Item-Control)
-- ...
+
+## Adapters
+The default edge control layer has `top, left, bottom, right, center` adapters, as follows: 
+![](https://user-images.githubusercontent.com/25744224/67158506-80d4f100-f36b-11e9-9d79-e5b3648f117f.png)
+
+You can [`add, remove, update`](#Button-Item-Control) items of any adapter.
 
 ## Button Item Control
 ```Objective-C
     static SJEdgeControlButtonItemTag const SJDemoButtonItemTag = 100;
    
-    // Add item to control layer
+    // Add item to top adapter
     {
         SJEdgeControlButtonItem *item = [[SJEdgeControlButtonItem alloc] initWithImage:[UIImage imageNamed:@"img_play"] target:self action:@selector(test) SJDemoButtonItemTag];
         [_player.defaultEdgeControlLayer.topAdapter addItem:item];
         [_player.defaultEdgeControlLayer.topAdapter reload];
     }
     
-    // Remove item
+    // Remove
     {
         [_player.defaultEdgeControlLayer.topAdapter removeItemForTag:SJDemoButtonItemTag];
         [_player.defaultEdgeControlLayer.topAdapter reload]; 
     }
 
-    // Update Item
+    // Update 
     {
         SJEdgeControlButtonItem *item = [_player.defaultEdgeControlLayer.topAdapter itemForTag:SJDemoButtonItemTag];
         // item.title = ...;
