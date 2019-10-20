@@ -1,4 +1,4 @@
-## In this guide
+## In this page
 - [Installation](#Installation)
 - [Configure rotation](#Configure-rotation)
 - [Demo](#Demo)
