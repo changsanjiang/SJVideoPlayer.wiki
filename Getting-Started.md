@@ -1,6 +1,6 @@
 ## In this guide
 - [Installation](#Installation)
-- [Configure rotation](#Configure rotation)
+- [Configure rotation](#Configure-rotation)
 
 
 ## Installation
