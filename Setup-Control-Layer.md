@@ -43,7 +43,7 @@ You can [`add, remove, update`](#Button-Item-Control) items of any adapter.
     controlLayer.hiddenBackButtonWhenOrientationIsPortrait = YES;
     controlLayer.showResidentBackButton = YES;
 
-    controlLayer.disabledPromptWhenNetworkStatusChanges = YES;
+    controlLayer.disabledPromptWhenNetworkStatusChanges = NO;
     controlLayer.showNetworkSpeedToLoadingView = YES; 
 
     controlLayer.hiddenBottomProgressIndicator = NO;
