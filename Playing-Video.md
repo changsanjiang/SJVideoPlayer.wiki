@@ -5,9 +5,9 @@
     - Play
     - Pause
     - Stop
-    - refresh 
-    - replay
-    - seekToTime
+    - Refresh 
+    - Replay
+    - SeekToTime
 
 
 ## Create Instance
@@ -40,7 +40,26 @@ class ViewController: UIViewController {
 ```
 
 ## Playback Control
-tmp
+
 ```swift
-tmp
+// Play. Begins playback of the current asset
+    self.player.play()
+
+// Pause. Pauses playback of the current asset
+    self.player.pause()
+
+// Stop. Stops playback and clean current asset
+    self.player.stop()
+
+// Refresh. Recreate current asset
+    self.player.refresh()
+
+// Replay. Seek to the starting position to play
+    self.player.replay()
+
+// SeekToTime. Seek to the specified time to play
+    let seconds = 10.0
+    self.player.seek(toTime: seconds) { (_) in
+        // ...
+    }
 ```
