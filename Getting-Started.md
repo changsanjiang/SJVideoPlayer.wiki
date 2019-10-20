@@ -86,4 +86,4 @@ v2.6.5 version and later need to configure rotation in your project. please foll
 
 ## Demo
 
-[here](https://github.com/changsanjiang/SJVideoPlayer/files/3747457/SJVideoPlayerDemo.zip)
+[Here](https://github.com/changsanjiang/SJVideoPlayer/files/3747457/SJVideoPlayerDemo.zip)
