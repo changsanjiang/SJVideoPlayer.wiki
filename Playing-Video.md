@@ -1,7 +1,7 @@
 ## In this guide
 - [Create Instance](#Create-Instance)
 - [Play A Video](#Play-A-Video)
-- [Playback Control](#Playback-Control]
+- [Playback Control](#Playback-Control)
     - Play
     - Pause
     - Stop
