@@ -18,12 +18,14 @@
 - (void)viewDidDisappear:(BOOL)animated {
     [super viewDidDisappear:animated];
     [self.player pause];
+    self.player.vc_isDisappeared = YES;
 }
 
 // Resume playback when view did appear
 - (void)viewDidAppear:(BOOL)animated {
     [super viewDidAppear:animated];
     [self.player play];
+    self.player.vc_isDisappeared = NO;
 }
 @end
 ```
