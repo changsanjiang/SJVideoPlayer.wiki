@@ -2,12 +2,6 @@
 - [Create Player](#Create-Player)
 - [Create Asset](#Create-Asset)
 - [Playback Control](#Playback-Control)
-    - Play
-    - Pause
-    - Stop
-    - Refresh 
-    - Replay
-    - SeekToTime
 
 
 ## Create Player
