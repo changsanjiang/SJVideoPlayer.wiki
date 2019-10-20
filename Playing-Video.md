@@ -34,7 +34,7 @@ class ViewController: UIViewController {
         self.player.urlAsset = SJVideoPlayerURLAsset.init(url: url)
     }
     
-// file URL
+// the url also can be a fileURL
 //    let url = URL.init(fileURLWithPath: ".../path/demo.mp4")
 //    self.player.urlAsset = SJVideoPlayerURLAsset.init(url: url)
 ```
