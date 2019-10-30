@@ -1,11 +1,12 @@
 ## In this page
-- [Reinstall in the following way](#Reinstall-in-the-following-way)
+- [Reinstall](#Reinstall)
 - [Project configuration](#Project-configuration)
 - [How to use](#How-to-use)
 
 
-## Reinstall in the following way
+## Reinstall
 
+Reinstall in the following way
 ```ruby
 pod 'SJBaseVideoPlayer/IJKPlayer'
 pod 'ijkplayerssl', :git => 'https://gitee.com/changsanjiang/ijkplayer.git'
