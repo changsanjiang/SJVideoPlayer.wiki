@@ -9,7 +9,7 @@ pod 'SJVideoPlayer'
 ## Project configuration
 Step 1:
 
-Remove the extra items, only arm64 & arm64e.
+Remove the extra items, retain only arm64 & arm64e.
 ![image](https://user-images.githubusercontent.com/25744224/67846368-132f7e80-fb3c-11e9-86cb-1079427f4e86.png)
 
 Step 2:
