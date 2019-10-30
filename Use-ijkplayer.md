@@ -1,3 +1,9 @@
+## In this page
+- [Reinstall in the following way](#Reinstall-in-the-following-way)
+- [Project configuration](#Project-configuration)
+- [How to use](#How-to-use)
+
+
 ## Reinstall in the following way
 
 ```ruby
@@ -17,7 +23,7 @@ Step 2:
 Set bitcode to NO.
 ![image](https://user-images.githubusercontent.com/25744224/67846536-5984dd80-fb3c-11e9-9a05-1bac02f42df3.png)
 
-## Use 
+## How to use 
 
 ```
 // 1. import header file
