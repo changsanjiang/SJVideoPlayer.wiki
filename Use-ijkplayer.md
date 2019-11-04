@@ -26,7 +26,7 @@ Set bitcode to NO.
 
 ## How to use 
 
-```
+```Objective-C
 // 1. import header file
 #import "SJIJKMediaPlaybackController.h"
 
