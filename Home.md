@@ -4,6 +4,7 @@ Welcome to the SJVideoPlayer wiki!
 - [Playing Video](https://github.com/changsanjiang/SJVideoPlayer/wiki/Playing-Video)
 - [Life Cycle](https://github.com/changsanjiang/SJVideoPlayer/wiki/Life-Cycle)
 - [Use ijkplayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-ijkplayer)
+- [Use AliPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliPlayer)
 - [Control Layer Views](https://github.com/changsanjiang/SJVideoPlayer/wiki/Control-Layer-Views)
 - [Setup Control Layer View](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Control-Layer-View)
 - [Setup Placeholder Image](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Placeholder-Image)
