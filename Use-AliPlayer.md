@@ -11,6 +11,7 @@ Reinstall in the following way
 
   pod 'SJBaseVideoPlayer/AliPlayer'
   pod 'SJVideoPlayer'
+  pod 'AliPlayerSDK_iOS', :git => 'https://gitee.com/changsanjiang/AliPlayerSDK.git'
 ```
 
 ## How to use 
