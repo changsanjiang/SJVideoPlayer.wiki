@@ -7,8 +7,10 @@
 
 Reinstall in the following way
 ```ruby
-pod 'SJBaseVideoPlayer/AliPlayer'
-pod 'SJVideoPlayer'
+  source 'https://cdn.cocoapods.org/'
+
+  pod 'SJBaseVideoPlayer/AliPlayer'
+  pod 'SJVideoPlayer'
 ```
 
 ## How to use 
