@@ -1,3 +1,12 @@
+# In this page:
+- [files](#files)
+- [in ObjC](#oc)
+- [in Swift](#swift) 
+- [more](#目前可设置内容)
+
+# files
+[AriaContorlLayer.zip](https://github.com/changsanjiang/SJVideoPlayer/files/3879828/Use-AriaContorlLayer.zip)
+
 # OC
 ## 桥接设置-Build Setting
 - 设置`Product Name`为工程名称
