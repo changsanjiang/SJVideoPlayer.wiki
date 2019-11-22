@@ -2,7 +2,7 @@
 - [files](#files)
 - [in ObjC](#oc)
 - [in Swift](#swift) 
-- [more](#目前可设置内容)
+- [introduce](#目前可设置内容)
 
 # files
 [AriaContorlLayer.zip](https://github.com/changsanjiang/SJVideoPlayer/files/3879828/Use-AriaContorlLayer.zip)
