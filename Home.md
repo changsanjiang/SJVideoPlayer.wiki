@@ -1,8 +1,7 @@
 Welcome to the SJVideoPlayer wiki!
 
 - [Getting Started](https://github.com/changsanjiang/SJVideoPlayer/wiki/Getting-Started)
-- [Playing Video](https://github.com/changsanjiang/SJVideoPlayer/wiki/Playing-Video)
-- [Life Cycle](https://github.com/changsanjiang/SJVideoPlayer/wiki/Life-Cycle)
+- [快速开始](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 - PlayerSDKs
     - [Use ijkplayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-ijkplayer)
     - [Use AliPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliPlayer)
