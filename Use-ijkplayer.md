@@ -13,7 +13,7 @@ pod 'ijkplayerssl', :git => 'https://gitee.com/changsanjiang/ijkplayer.git'
 pod 'SJVideoPlayer'
 ```
 
-注意: 如果podfile中包含了`use_frameworks!`, 请参考[这里](https://github.com/changsanjiang/SJVideoPlayer/issues/247)
+注意: 如果podfile中包含了`use_frameworks!`, 请参考[这里](https://github.com/changsanjiang/SJVideoPlayer/issues/247#issuecomment-603260385)
 
 ## Project configuration
 Step 1:
