@@ -1,5 +1,10 @@
 Welcome to the SJVideoPlayer wiki!
 
+# FAQs
+- [点击旋转卡死或者旋转出现异常?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E7%82%B9%E5%87%BB%E6%97%8B%E8%BD%AC%E5%8D%A1%E6%AD%BB%E6%88%96%E8%80%85%E6%97%8B%E8%BD%AC%E5%87%BA%E7%8E%B0%E5%BC%82%E5%B8%B8%3F)
+- [如何使标题居中显示?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E6%A0%87%E9%A2%98%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA%3F)
+
+# Features
 - [Getting Started](https://github.com/changsanjiang/SJVideoPlayer/wiki/Getting-Started)
 - [快速开始](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 - [旋转和直接全屏](https://github.com/changsanjiang/SJVideoPlayer/wiki/旋转和直接全屏)
