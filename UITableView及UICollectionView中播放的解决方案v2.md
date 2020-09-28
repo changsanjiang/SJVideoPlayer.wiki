@@ -212,6 +212,8 @@ SJPlayModel *model = [SJPlayModel playModelWithTableView:_tableView indexPath:in
 当设置资源进行播放后, 管理类会监听`TableView`的滚动, 会在设置资源时及后续滚动触发时, 由`NSIndexPath`来定位具体的`Cell`, 判断其是否显示在屏幕中. 如果已显示, 会尝试获取播放器父视图, 我们之前看到的标记协议`SJPlayModelPlayerSuperview `就是用于此处的, 根据它获取父视图, 并添加到其中, 实现如下: 
 
 ```oc
+/// 注意: 此处为内部源码实现, 实际使用中, 只需按照之前的步骤配置好 playModel 即可
+
 /// 管理类可能进行的操作
 UIView *superview = [_tableView viewWithProtocol:@protocol(SJPlayModelPlayerSuperview) atIndexPath:_indexPath];
 [superview addSubview:player.view];
