@@ -4,6 +4,7 @@ Welcome to the SJVideoPlayer wiki!
 - [点击旋转卡死或者旋转出现异常?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E7%82%B9%E5%87%BB%E6%97%8B%E8%BD%AC%E5%8D%A1%E6%AD%BB%E6%88%96%E8%80%85%E6%97%8B%E8%BD%AC%E5%87%BA%E7%8E%B0%E5%BC%82%E5%B8%B8%3F)
 - [控制层上的按钮 如何添加 删除 修改?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%8E%A7%E5%88%B6%E5%B1%82%E4%B8%8A%E7%9A%84%E6%8C%89%E9%92%AE%E5%A6%82%E4%BD%95-%E6%B7%BB%E5%8A%A0-%E5%88%A0%E9%99%A4-%E4%BF%AE%E6%94%B9%3F)
 - [控制层上的标题 如何居中显示?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E6%A0%87%E9%A2%98%E5%B1%85%E4%B8%AD%E6%98%BE%E7%A4%BA%3F)
+- [如何 隐藏亮度和音量的提示视图?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%A6%82%E4%BD%95-%E9%9A%90%E8%97%8F%E4%BA%AE%E5%BA%A6%E5%92%8C%E9%9F%B3%E9%87%8F%E7%9A%84%E6%8F%90%E7%A4%BA%E8%A7%86%E5%9B%BE%3F)
 
 # Features
 - [Getting Started](https://github.com/changsanjiang/SJVideoPlayer/wiki/Getting-Started)
