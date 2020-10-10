@@ -18,6 +18,7 @@
     _player.controlLayerAppearObserver.appearStateDidChangeExeBlock = ^(id<SJControlLayerAppearManager>  _Nonnull mgr) {
         __strong typeof(_self) self = _self;
         if ( !self ) return;
+        // 仅在控制层显示后更新约束
         if ( mgr.isAppeared ) {
             [self.player.defaultEdgeControlLayer.bottomAdapter mas_updateConstraints:^(MASConstraintMaker *make) {
                 make.top.offset(44);
