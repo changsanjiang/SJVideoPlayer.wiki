@@ -7,12 +7,14 @@
 ```Objective-C
     UIView *redView = [UIView.alloc initWithFrame:CGRectZero];
     redView.backgroundColor = UIColor.redColor;
+    // 添加自定义视图到底部容器视图中
     [_player.defaultEdgeControlLayer.bottomContainerView addSubview:redView];
     [redView mas_makeConstraints:^(MASConstraintMaker *make) {
         make.top.left.right.offset(0);
         make.height.offset(44);
     }];
     
+    // 修改bottomAdapter的约束
     _player.controlLayerAppearObserver.appearStateDidChangeExeBlock = ^(id<SJControlLayerAppearManager>  _Nonnull mgr) {
         __strong typeof(_self) self = _self;
         if ( !self ) return;
