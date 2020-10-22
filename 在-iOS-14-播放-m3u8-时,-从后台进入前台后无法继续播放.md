@@ -1,0 +1,1 @@
+更新 SJBaseVideoPlayer 到 3.4.2 即可修复. 
