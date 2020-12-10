@@ -1,10 +1,12 @@
+这个是针对 AliPlayer 的 trackInfos 的切换方式,  通过 URL 切换请直接前往 [切换清晰度](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%88%87%E6%8D%A2%E6%B8%85%E6%99%B0%E5%BA%A6) 查看.
+
 ```Objective-C
 #import <SJBaseVideoPlayer/SJAliMediaPlaybackController.h>
 
     SJAliMediaPlaybackController *playbackController = SJAliMediaPlaybackController.new;
     _player.playbackController = playbackController
 
-    // 获取到track后, 查询是否有其他清晰度的track
+    // 当前视频的所有 track 准备好后, 查询它们中是否有可切换的 track
     __weak typeof(self) _self = self;
     playbackController.onTrackReadyExeBlock = ^(SJAliMediaPlaybackController * _Nonnull playbackController) {
         __strong typeof(_self) self = _self;
