@@ -15,8 +15,8 @@ Welcome to the SJVideoPlayer wiki!
     - [在 iOS 14 播放 m3u8 时, 从后台进入前台后无法继续播放](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%9C%A8-iOS-14-%E6%92%AD%E6%94%BE-m3u8-%E6%97%B6,-%E4%BB%8E%E5%90%8E%E5%8F%B0%E8%BF%9B%E5%85%A5%E5%89%8D%E5%8F%B0%E5%90%8E%E6%97%A0%E6%B3%95%E7%BB%A7%E7%BB%AD%E6%92%AD%E6%94%BE)
     - [如何播放本地文件?](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%A6%82%E4%BD%95%E6%92%AD%E6%94%BE%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%3F)
 
-# Features
-- [Getting Started](https://github.com/changsanjiang/SJVideoPlayer/wiki/Getting-Started)
+### 介绍 
+- [文档](https://github.com/changsanjiang/SJVideoPlayer/wiki/Documents)
 - [快速开始](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 - [旋转和直接全屏](https://github.com/changsanjiang/SJVideoPlayer/wiki/旋转和直接全屏)
 - [播放记录](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%92%AD%E6%94%BE%E8%AE%B0%E5%BD%95)
@@ -31,9 +31,8 @@ Welcome to the SJVideoPlayer wiki!
     - [切换至 AliPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliPlayer)
     - [切换至 AliyunVodPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliVodPlayer)
     - [切换至 PLPlayerKit](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-PLPlayerKit)
-- Control Layer
-    - [Control Layer Views](https://github.com/changsanjiang/SJVideoPlayer/wiki/Control-Layer-Views)
-    - [Setup Control Layer View](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Control-Layer-View)
-    - [Use AriaContorlLayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AriaContorlLayer)
-- [Setup Placeholder Image](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Placeholder-Image)
-- [Setup Progress Slider](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Progress-Slider)
+- 控制层介绍
+    - [控制层视图介绍](https://github.com/changsanjiang/SJVideoPlayer/wiki/Control-Layer-Views)
+    - [控制层上的item介绍](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Control-Layer-View)
+- [设置占位图](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Placeholder-Image)
+- [设置进度条](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Progress-Slider)
