@@ -40,8 +40,6 @@
             }
         }
         
-        if ( definitions.count != 0 ) {
-            self.player.definitionURLAssets = definitions;
-        }
+        self.player.definitionURLAssets = definitions;
     };
 ```
