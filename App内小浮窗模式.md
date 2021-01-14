@@ -1,7 +1,9 @@
 ### 模式1: 当viewController退出时切换为小浮窗播放
 
-- [效果演示](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
-- 配置代码如下: 
+[效果演示](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
+
+配置代码如下: 
+
 ```Objective-C
 // step 0: 导入头文件
 #import <SJVideoPlayer/SJVideoPlayer.h>
@@ -13,11 +15,11 @@
 @end
 
 @implementation SJFloatModeDemoViewController1
-// step 1: 为ViewController自定义初始化方法(用于比较 将要返回的控制器在当前window中的是否存在) 
+// step 1: 为ViewController自定义初始化方法(用于比较需要返回的控制器在当前window中的是否存在) 
 + (instancetype)viewControllerWithVideoId:(NSInteger)videoId {
     UIWindow *window = UIApplication.sharedApplication.keyWindow;
     SJFloatModeDemoViewController1 *instance = nil;
-    // 比较 将要返回的控制器在当前window中的是否存在
+    // 比较需要返回的控制器在当前window中的是否存在
     // 如果存在则返回该控制器, 否则创建一个新的控制器
     for ( __kindof UIViewController *vc in window.SVTC_playbackInFloatingViewControllers ) {
         if ( [vc isKindOfClass:SJFloatModeDemoViewController1.class] ) {
@@ -72,7 +74,7 @@
     }; 
 }
 
-// step 3: 
+// step 3: 返回当前小浮窗控制器
 - (SJFloatSmallViewTransitionController *_Nullable)SVTC_floatSmallViewTransitionController {
     return (SJFloatSmallViewTransitionController *)_player.floatSmallViewController;
 }
