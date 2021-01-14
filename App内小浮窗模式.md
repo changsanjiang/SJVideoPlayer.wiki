@@ -1,7 +1,7 @@
 ### 模式1: 当viewController退出时切换为小浮窗播放
 
-[录屏演示效果](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
-
+- [效果演示](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
+- 配置代码如下: 
 ```Objective-C
 // step 0: 导入头文件
 #import <SJVideoPlayer/SJVideoPlayer.h>
