@@ -1,0 +1,101 @@
+### 模式1: 当viewController退出时切换为小浮窗播放
+
+[录屏演示效果](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
+
+```Objective-C
+// step 0: 导入头文件
+#import <SJVideoPlayer/SJVideoPlayer.h>
+#import "SJFloatSmallViewTransitionController.h"
+
+@interface SJFloatModeDemoViewController1 ()
+@property (nonatomic, strong) SJVideoPlayer *player;
+@property (nonatomic) NSInteger videoId;
+@end
+
+@implementation SJFloatModeDemoViewController1
+// step 1: 为ViewController自定义初始化方法(用于比较 将要返回的控制器在当前window中的是否存在) 
++ (instancetype)viewControllerWithVideoId:(NSInteger)videoId {
+    UIWindow *window = UIApplication.sharedApplication.keyWindow;
+    SJFloatModeDemoViewController1 *instance = nil;
+    // 比较 将要返回的控制器在当前window中的是否存在
+    // 如果存在则返回该控制器, 否则创建一个新的控制器
+    for ( __kindof UIViewController *vc in window.SVTC_playbackInFloatingViewControllers ) {
+        if ( [vc isKindOfClass:SJFloatModeDemoViewController1.class] ) {
+            SJFloatModeDemoViewController1 *playbackViewController = vc;
+            if ( playbackViewController.videoId == videoId ) {
+                instance = playbackViewController;
+                break;
+            }
+        }
+    }
+    
+    if ( instance == nil ) {
+        instance = [SJFloatModeDemoViewController1.alloc initWithVideoId:videoId];
+    }
+    return instance;
+}
+
+- (instancetype)initWithVideoId:(NSInteger)videoId {
+    self = [super init];
+    if ( self ) {
+        _videoId = videoId;
+    }
+    return self;
+}
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    self.view.backgroundColor = UIColor.whiteColor;
+    
+    _player = SJVideoPlayer.player;
+    _player.resumePlaybackWhenAppDidEnterForeground = YES;
+    _player.defaultEdgeControlLayer.fixesBackItem = YES;
+    _player.URLAsset = [SJVideoPlayerURLAsset.alloc initWithURL:SourceURL0];
+    [self.view addSubview:_player.view];
+    [_player.view mas_makeConstraints:^(MASConstraintMaker *make) {
+        if (@available(iOS 11.0, *)) {
+            make.top.equalTo(self.view.mas_safeAreaLayoutGuideTop);
+        } else {
+            make.top.offset(20);
+        }
+        make.left.right.offset(0);
+        make.height.equalTo(self.view.mas_width).multipliedBy(9/16.0);
+    }];
+     
+    // step 2: 设置小浮窗控制器
+    _player.floatSmallViewController = SJFloatSmallViewTransitionController.alloc.init;
+    __weak typeof(self) _self = self;
+    _player.floatSmallViewController.doubleTappedOnTheFloatViewExeBlock = ^(id<SJFloatSmallViewController>  _Nonnull controller) {
+        __strong typeof(_self) self = _self;
+        if ( self == nil ) return;
+        self.player.isPaused ? [self.player play] : [self.player pause];
+    }; 
+}
+
+// step 3: 
+- (SJFloatSmallViewTransitionController *_Nullable)SVTC_floatSmallViewTransitionController {
+    return (SJFloatSmallViewTransitionController *)_player.floatSmallViewController;
+}
+
+- (BOOL)shouldAutorotate {
+    return NO;
+}
+
+- (void)viewWillAppear:(BOOL)animated {
+    [super viewWillAppear:animated];
+    [self.navigationController setNavigationBarHidden:YES animated:YES];
+}
+
+- (void)viewDidAppear:(BOOL)animated {
+    [super viewDidAppear:animated];
+    // step 4
+    _player.vc_isDisappeared = NO;
+}
+
+- (void)viewWillDisappear:(BOOL)animated {
+    [super viewWillDisappear:animated];
+    [self.navigationController setNavigationBarHidden:NO animated:YES];
+    // step 5
+    _player.vc_isDisappeared = YES;
+}
+```
