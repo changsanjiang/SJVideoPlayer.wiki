@@ -1,6 +1,6 @@
 ### 模式1: 当viewController退出时切换为小浮窗播放
 
-[效果演示](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
+[查看视频演示效果](https://user-images.githubusercontent.com/25744224/104542497-97492580-565e-11eb-8008-2149168ab47e.mp4) 
 
 配置代码如下: 
 
@@ -100,4 +100,32 @@
     // step 5
     _player.vc_isDisappeared = YES;
 }
+```
+
+
+### 模式2: 在TableView或UICollectionView中播放时, 当播放器视图滑动消失时, 显示小浮窗视图
+
+[查看视频演示效果](https://user-images.githubusercontent.com/25744224/104547858-7e467180-566a-11eb-9b64-c8e0253a2715.mp4) 
+
+```Objective-C
+        _player = [SJVideoPlayer player];
+        // step 1: 开启控制器
+        _player.floatSmallViewController.enabled = YES;
+        
+        __weak typeof(self) _self = self;
+        // step 2: 配置单击小浮窗时的回调
+        _player.floatSmallViewController.singleTappedOnTheFloatViewExeBlock = ^(id<SJFloatSmallViewController>  _Nonnull floatSmallViewController) {
+            __strong typeof(_self) self = _self;
+            if ( !self ) return ;
+            [floatSmallViewController dismissFloatView];
+            [self.navigationController pushViewController:[[SJViewController4 alloc] initWithAsset:self.player.URLAsset] animated:YES];
+        };
+        
+        // step 3: 配置双击小浮窗时的回调
+        _player.floatSmallViewController.doubleTappedOnTheFloatViewExeBlock = ^(id<SJFloatSmallViewController>  _Nonnull controller) {
+            __strong typeof(_self) self = _self;
+            if ( !self ) return ;
+            
+            self.player.timeControlStatus == SJPlaybackTimeControlStatusPaused ? [self.player play] : [self.player pause];
+        };
 ```
