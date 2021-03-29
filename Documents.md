@@ -1248,7 +1248,7 @@ _player.defaultEdgeControlLayer.hiddenBottomProgressIndicator = YES;
 <h3 id="20.5">20.5 是否在loadingView上显示网速</h3>
 
 ```Objective-C
-_player.defaultEdgeControlLayer.showsNetworkSpeedToLoadingView = YES;
+_player.defaultEdgeControlLayer.loadingView.showsNetworkSpeed = YES;
 ```
 
 <h3 id="20.6">20.6 自定义loadingView</h3>
