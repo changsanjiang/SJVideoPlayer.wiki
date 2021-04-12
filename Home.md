@@ -19,7 +19,7 @@ Welcome to the SJVideoPlayer wiki!
 # 介绍 
 - [文档](https://github.com/changsanjiang/SJVideoPlayer/wiki/Documents)
 - [快速开始](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-- [旋转横屏和竖屏全屏](https://github.com/changsanjiang/SJVideoPlayer/wiki/旋转和直接全屏)
+- [旋转横屏和竖屏全屏](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%97%8B%E8%BD%AC%E6%A8%AA%E5%B1%8F%E5%92%8C%E7%AB%96%E5%B1%8F%E5%85%A8%E5%B1%8F)
 - [播放记录](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%92%AD%E6%94%BE%E8%AE%B0%E5%BD%95)
 - [长按快进](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E9%95%BF%E6%8C%89%E5%BF%AB%E8%BF%9B)
 - [弹幕](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E5%BC%B9%E5%B9%95)
