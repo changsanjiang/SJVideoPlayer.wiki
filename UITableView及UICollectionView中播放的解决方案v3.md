@@ -30,6 +30,9 @@
 @end
 ```
 
+___
+
+
 - case 2: The controller contains a UICollectionView, and the UICollectionViewCell of the UICollectionView contains a player superview.
 
 ```Objective-C
@@ -60,6 +63,8 @@
 @implementation YourCollectionViewCell
 // ...
 @end
+
+___
 
 case 3: The controller contains a UITableView, UITableViewCell of the UITableView contains a UICollectionView, and the UICollectionViewCell of the UICollectionView contains a player superview.
 
