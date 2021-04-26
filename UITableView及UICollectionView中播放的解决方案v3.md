@@ -1,4 +1,4 @@
-required: SJBaseVideoPlayer(https://github.com/changsanjiang/SJBaseVideoPlayer/releases) >= 3.6.1
+required: [SJBaseVideoPlayer](https://github.com/changsanjiang/SJBaseVideoPlayer/releases) >= 3.6.1
 
 - case 1: The controller contains a UITableView, and the UITableViewCell of the UITableView contains a player superview.
 
