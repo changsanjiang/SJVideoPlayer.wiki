@@ -15,7 +15,7 @@ required: [SJBaseVideoPlayer](https://github.com/changsanjiang/SJBaseVideoPlayer
         _player = [SJVideoPlayer player];
     }
     
-    SJPlayModel *playModel = [SJPlayModel playModelWithTableView:_tableView indexPath:indexPath superviewKey:@"playerSuperview"];
+    SJPlayModel *playModel = [SJPlayModel playModelWithTableView:_tableView indexPath:indexPath superviewSelector:@selector(playerSuperview)];
     _player.URLAsset = [[SJVideoPlayerURLAsset alloc] initWithURL:URL playModel:playModel];
 }
 // ...
@@ -50,7 +50,7 @@ ___
         _player = [SJVideoPlayer player];
     }
     
-    SJPlayModel *playModel = [SJPlayModel playModelWithCollectionView:_collectionView indexPath:indexPath superviewKey:@"playerSuperview"];
+    SJPlayModel *playModel = [SJPlayModel playModelWithCollectionView:_collectionView indexPath:indexPath superviewSelector:@selector(playerSuperview)];
     _player.URLAsset = [[SJVideoPlayerURLAsset alloc] initWithURL:URL playModel:playModel];
 }
 // ...
@@ -85,9 +85,10 @@ case 3: The controller contains a UITableView, UITableViewCell of the UITableVie
     }
     
     YourTableViewCell *tableViewCell = [_tableView cellForRowAtIndexPath:rowIndexPath];
-    SJPlayModel *playModel = [SJPlayModel playModelWithCollectionView:tableViewCell.collectionView indexPath:itemIndexPath superviewKey:@"playerSuperview"];
+    SJPlayModel *playModel = [SJPlayModel playModelWithCollectionView:tableViewCell.collectionView indexPath:itemIndexPath superviewSelector:@selector(playerSuperview)];
 
     SJPlayModel *next = [SJPlayModel playModelWithTableView:_tableView indexPath:rowIndexPath];
+    next.scrollViewSelector = @selector(collectionView);
     playModel.nextPlayModel = next;
     _player.URLAsset = [[SJVideoPlayerURLAsset alloc] initWithURL:URL playModel:playModel];
 }
