@@ -1,3 +1,7 @@
+以下内容已过期, 请参考最新版本([SJBaseVideoPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/UITableView%E5%8F%8AUICollectionView%E4%B8%AD%E6%92%AD%E6%94%BE%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88v3) >= 3.6.3):
+
+# 以下内容已弃用
+
 ## 操作步骤:
 1. 在Cell中添加一个视图, 该视图遵守了`SJPlayModelPlayerSuperview`协议.
 2. 设置播放资源时, 需传入`SJPlayModel`, 传入`tableView`及对应的`indexPath`.
