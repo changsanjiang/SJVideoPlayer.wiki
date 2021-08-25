@@ -55,10 +55,10 @@ v2.6.5 往后的版本, 请[配置旋转 !!](https://github.com/changsanjiang/SJ
 * [5.5 自己动手撸一个 SJDeviceVolumeAndBrightnessManager, 替换作者原始实现](#5.5)
 
 #### [6. 旋转](#6)
-内容已经迁移至[Wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/旋转和直接全屏)
+内容已经迁移至[Wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%97%8B%E8%BD%AC%E6%A8%AA%E5%B1%8F%E5%92%8C%E7%AB%96%E5%B1%8F%E5%85%A8%E5%B1%8F#rotation)
 
 #### [7. 直接全屏而不旋转](#7)
-内容已经迁移至[Wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/旋转和直接全屏)
+内容已经迁移至[Wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%97%8B%E8%BD%AC%E6%A8%AA%E5%B1%8F%E5%92%8C%E7%AB%96%E5%B1%8F%E5%85%A8%E5%B1%8F#FitOnScreen)
 
 #### [8. 镜像翻转](#8)
 * [8.1 翻转和恢复](#8.1)
