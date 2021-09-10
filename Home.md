@@ -32,6 +32,7 @@ Welcome to the SJVideoPlayer wiki!
     - [切换至 AliPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliPlayer)
     - [切换至 AliyunVodPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-AliVodPlayer)
     - [切换至 PLPlayerKit](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-PLPlayerKit)
+    - [切换至 KSYMediaPlayer](https://github.com/changsanjiang/SJVideoPlayer/wiki/Use-KSYMediaPlayer)
 - 控制层介绍
     - [控制层视图介绍](https://github.com/changsanjiang/SJVideoPlayer/wiki/Control-Layer-Views)
     - [控制层上的item介绍](https://github.com/changsanjiang/SJVideoPlayer/wiki/Setup-Control-Layer-View)
