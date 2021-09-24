@@ -11,7 +11,7 @@ Reinstall in the following way
 
   pod 'SJBaseVideoPlayer/KSYMediaPlayer'
   pod 'SJVideoPlayer'
-  pod 'KSYMediaPlayer_iOS/KSYMediaPlayer_vod', :podspec => 'https://raw.githubusercontent.com/ksvc/KSYMediaPlayer_iOS/master/KSYMediaPlayer_iOS.podspec'
+  pod 'KSYMediaPlayer_iOS/KSYMediaPlayer_vod', :git => 'https://github.com/ksvc/KSYMediaPlayer_iOS.git'
 ```
 
 ## How to use 
