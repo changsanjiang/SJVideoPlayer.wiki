@@ -772,7 +772,7 @@ ___
 
 ```Objective-C
 __weak typeof(self) _self = self;
-_gestureControl.singleTapHandler = ^(id<SJPlayerGestureControl>  _Nonnull control, CGPoint location) {
+_gestureController.singleTapHandler = ^(id<SJGestureController>  _Nonnull control, CGPoint location) {
 __strong typeof(_self) self = _self;
 if ( !self ) return ;
 /// 让控制层显示或隐藏
@@ -788,7 +788,7 @@ if ( !self ) return ;
 
 ```Objective-C
 __weak typeof(self) _self = self;
-_gestureControl.doubleTapHandler = ^(id<SJPlayerGestureControl>  _Nonnull control, CGPoint location) {
+_gestureController.doubleTapHandler = ^(id<SJGestureController>  _Nonnull control, CGPoint location) {
 __strong typeof(_self) self = _self;
 if ( !self ) return ;
 if ( [self playStatus_isPlaying] )
@@ -805,7 +805,7 @@ else
 
 ```Objective-C
 __weak typeof(self) _self = self;
-_gestureControl.panHandler = ^(id<SJPlayerGestureControl>  _Nonnull control, SJPanGestureTriggeredPosition position, SJPanGestureMovingDirection direction, SJPanGestureRecognizerState state, CGPoint translate) {
+_gestureController.panHandler = ^(id<SJGestureController>  _Nonnull control, SJPanGestureTriggeredPosition position, SJPanGestureMovingDirection direction, SJPanGestureRecognizerState state, CGPoint translate) {
 __strong typeof(_self) self = _self;
 if ( !self ) return ;
 /// ....
@@ -820,7 +820,7 @@ if ( !self ) return ;
 
 ```Objective-C
 __weak typeof(self) _self = self;
-_gestureControl.pinchHandler = ^(id<SJPlayerGestureControl>  _Nonnull control, CGFloat scale) {
+_gestureController.pinchHandler = ^(id<SJGestureController>  _Nonnull control, CGFloat scale) {
 __strong typeof(_self) self = _self;
 if ( !self ) return ;
 self.playbackController.videoGravity = scale > 1 ?AVLayerVideoGravityResizeAspectFill:AVLayerVideoGravityResizeAspect;
@@ -830,7 +830,7 @@ self.playbackController.videoGravity = scale > 1 ?AVLayerVideoGravityResizeAspec
 <h3 id="10.5">10.5 设置支持的手势</h3>
 
 ```Objective-C
-_player.gestureControl.supportedGestureTypes = SJPlayerGestureTypeMask_Default
+_player.gestureController.supportedGestureTypes = SJPlayerGestureTypeMask_Default
 
 typedef enum : NSUInteger {
     SJPlayerGestureTypeMask_None,
@@ -852,7 +852,7 @@ typedef enum : NSUInteger {
 ```Objective-C
 /// 例如 替换单击手势的处理
 __weak typeof(self) _self = self;
-_player.gestureControl.singleTapHandler = ^(id<SJPlayerGestureControl>  _Nonnull control, CGPoint location) {
+_player.gestureController.singleTapHandler = ^(id<SJGestureController>  _Nonnull control, CGPoint location) {
 __strong typeof(_self) self = _self;
 if ( !self ) return ;
 /// .....你的处理
@@ -903,21 +903,21 @@ ___
 ///
 ///         了解更多请前往协议头文件查看
 ///
-@property (nonatomic, strong, null_resettable) id<SJPromptProtocol> prompt;
+@property (nonatomic, strong, null_resettable) id<SJTextPopupController> textPopupController;
 
 ///
 /// 左下角弹出提示
 ///
 ///         了解更多请前往协议头文件查看
 ///
-@property (nonatomic, strong, null_resettable) id<SJPromptPopupController> promptPopupController;
+@property (nonatomic, strong, null_resettable) id<SJPromptingPopupController> promptingPopupController;
 ```
 
 <h3 id="12.1">12.2 配置提示文本</h3>
 
 ```Objective-C
-_player.prompt.backgroundColor = ...;
-_player.prompt.contentInset = ...;
+_player.textPopupController.backgroundColor = ...;
+_player.textPopupController.contentInset = ...;
 ```
 
 ___
