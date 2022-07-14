@@ -10,7 +10,6 @@ Reinstall in the following way
 ```ruby
 source 'https://cdn.cocoapods.org/'
 pod 'SJBaseVideoPlayer/IJKPlayer'
-pod 'ijkplayerssl', :git => 'https://gitee.com/changsanjiang/ijkplayer.git'
 pod 'SJVideoPlayer'
 ```
 
