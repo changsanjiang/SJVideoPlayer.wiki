@@ -375,13 +375,13 @@ _player.URLAsset = asset1;
 
 当您想在后台播放视频时:
 
-1. 需要设置 videoPlayer.pauseWhenAppDidEnterBackground = NO; (该值默认为YES, 即App进入后台默认暂停).
+1. 需要设置 videoPlayer.pausedInBackground = NO; (该值默认为YES, 即App进入后台默认暂停).
 
 2. 前往 `TARGETS` -> `Capability` -> enable `Background Modes` -> select this mode `Audio, AirPlay, and Picture in Picture`
 </p>
 
 ```Objective-C
-_player.pauseWhenAppDidEnterBackground = NO; // 默认值为 YES, 即进入后台后 暂停.
+_player.pausedInBackground = NO; // 默认值为 YES, 即进入后台后 暂停.
 ```
 
 <h3 id="3.19">3.19 进入前台, 是否恢复播放</h3>
