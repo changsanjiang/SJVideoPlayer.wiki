@@ -2,7 +2,7 @@ v2.6.5 往后的版本, 请[配置旋转 !!](https://github.com/changsanjiang/SJ
 
 #### [1. 视图层次结构](#1)
 
-该部分内容已迁移至[wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/UITableView%E5%8F%8AUICollectionView%E4%B8%AD%E6%92%AD%E6%94%BE%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88v2)
+该部分内容已迁移至 Wiki [UITableView及UICollectionView中播放的解决方案v2](https://github.com/changsanjiang/SJVideoPlayer/wiki/UITableView%E5%8F%8AUICollectionView%E4%B8%AD%E6%92%AD%E6%94%BE%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88v2)
 
 #### [2. URLAsset](#2)
 * [2.1 播放 URL(本地文件或远程资源)](#2.1)
@@ -52,7 +52,8 @@ v2.6.5 往后的版本, 请[配置旋转 !!](https://github.com/changsanjiang/SJ
 * [5.2 调整设备声音](#5.2)
 * [5.3 监听状态改变🔥](#5.3)
 * [5.4 禁止播放器设置](#5.4)
-* [5.5 自己动手撸一个 SJDeviceVolumeAndBrightnessManager, 替换作者原始实现](#5.5)
+* [5.5 隐藏视图提示](#5.5)
+* [5.6 自己动手撸一个 SJDeviceVolumeAndBrightnessManager, 替换作者原始实现](#5.5)
 
 #### [6. 旋转](#6)
 内容已经迁移至[Wiki](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%97%8B%E8%BD%AC%E6%A8%AA%E5%B1%8F%E5%92%8C%E7%AB%96%E5%B1%8F%E5%85%A8%E5%B1%8F#rotation)
@@ -193,7 +194,7 @@ _player.URLAsset = [SJVideoPlayerURLAsset.alloc initWithOtherAsset:otherAsset];
 <h3 id="2.5">2.5 播放记录</h3>
 
 <p>
-内容已迁移至wiki: https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%92%AD%E6%94%BE%E8%AE%B0%E5%BD%95
+内容已迁移至 Wiki: [播放记录](https://github.com/changsanjiang/SJVideoPlayer/wiki/%E6%92%AD%E6%94%BE%E8%AE%B0%E5%BD%95)
 </p>
 
 ___
@@ -662,7 +663,16 @@ _player.disableBrightnessSetting = YES;
 _player.disableVolumeSetting = YES;
 ```
 
-<h3 id="5.5">5.5 自己动手撸一个 SJDeviceVolumeAndBrightnessController, 替换作者原始实现</h2>
+<h3 id="5.5">5.5 隐藏视图提示</h2>
+
+```Objective-C
+#import "SJDeviceVolumeAndBrightnessController.h"
+
+SJDeviceVolumeAndBrightnessController *controller = _player.deviceVolumeAndBrightnessController;
+controller.showsPopupView = NO;
+```
+
+<h3 id="5.6">5.6 自己动手撸一个 SJDeviceVolumeAndBrightnessController, 替换作者原始实现</h2>
 
 <p>
 当需要对设备音量视图进行自定义时, 可以自己动手撸一个 SJDeviceVolumeAndBrightnessController. 
