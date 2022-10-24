@@ -629,21 +629,21 @@ ___
 <h2 id="5">5. 设备亮度和音量</h2>
 
 <p>
-设备亮度和音量的调整, 此部分的内容由 "id &lt;SJDeviceVolumeAndBrightnessManager&gt; deviceVolumeAndBrightnessManager" 提供支持.
+设备亮度和音量的调整, 此部分的内容由 "id &lt;SJDeviceVolumeAndBrightnessController&gt; deviceVolumeAndBrightnessController" 提供支持.
 </p>
 
 <h3 id="5.1">5.1 调整设备亮度</h2>
 
 ```Objective-C
 // 0 到 1
-_player.deviceVolumeAndBrightnessManager.brightness = 1.0;
+_player.deviceVolumeAndBrightnessController.brightness = 1.0;
 ```
 
 <h3 id="5.2">5.2 调整设备声音</h2>
 
 ```Objective-C
 // 0 到 1
-_player.deviceVolumeAndBrightnessManager.volume = 1.0;
+_player.deviceVolumeAndBrightnessController.volume = 1.0;
 ```
 
 <h3 id="5.3">5.3 监听状态改变🔥</h2>
@@ -652,7 +652,7 @@ _player.deviceVolumeAndBrightnessManager.volume = 1.0;
 ///
 /// 观察者
 ///
-@property (nonatomic, strong, readonly) id<SJDeviceVolumeAndBrightnessManagerObserver> deviceVolumeAndBrightnessObserver;
+@property (nonatomic, strong, readonly) id<SJDeviceVolumeAndBrightnessControllerObserver> deviceVolumeAndBrightnessObserver;
 ```
 
 <h3 id="5.4">5.4 禁止播放器设置</h2>
@@ -662,14 +662,14 @@ _player.disableBrightnessSetting = YES;
 _player.disableVolumeSetting = YES;
 ```
 
-<h3 id="5.5">5.5 自己动手撸一个 SJDeviceVolumeAndBrightnessManager, 替换作者原始实现</h2>
+<h3 id="5.5">5.5 自己动手撸一个 SJDeviceVolumeAndBrightnessController, 替换作者原始实现</h2>
 
 <p>
-当需要对设备音量视图进行自定义时, 可以自己动手撸一个 SJDeviceVolumeAndBrightnessManager. 
+当需要对设备音量视图进行自定义时, 可以自己动手撸一个 SJDeviceVolumeAndBrightnessController. 
 </p>
 
 ```Objective-C
-_player.deviceVolumeAndBrightnessManager = Your deviceVolumeAndBrightnessManager;
+_player.deviceVolumeAndBrightnessController = Your deviceVolumeAndBrightnessController;
 ```
 ___
 
